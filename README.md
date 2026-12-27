@@ -219,5 +219,7 @@ License
 This project is provided for educational and demonstration purposes. You may adapt it for learning and non-commercial projects with appropriate attribution.
 
 ---
+![ESP32 Wi-Fi Smart Water Quality Monitoring System - Rajan Robotics](ESP32_WiFi_Smart_Water_Quality_Monitoring_System.png)
+---
 
 Rajan Robotics – Vision to Reality
